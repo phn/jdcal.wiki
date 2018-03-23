@@ -1,0 +1,9 @@
+# **Dates 01**
+
+In a 400 year period there are:
+
+w: Weeks    and    d: Days
+
+Why?  Is this useful?
+
+
